@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alexander`s blog</title>
+    <link rel="stylesheet" href="/static/css/blog.css">
+    <link rel="icon" href="/static/images/blog/blog%20logo.svg">
+</head>
+<body>
+<header>
+    <div class="header_container">
+        <div class="logo">
+            <img src="/static/images/blog/blog%20logo.svg" alt="Логотип блога" height="60px" width="60px">
+        </div>
+        <nav class="navigation">
+            <ul class="menu">
+                <li class="nav_links"><a href="#">Главная</a></li>
+                <li class="nav_links"><a href="#">О себе</a></li>
+                <li class="nav_links"><a href="#">Контакты</a></li>
+            </ul>
+        </nav>
+        <!-- Удалён блок header_tools с поиском и старой кнопкой темы -->
+    </div>
+</header>
+<main>
+    <div class="main_container">
+        <div class="main_information">
+            <section class="about_blog">
+                <div class="about_blog-author_wrapper">
+                    <img src="/static/images/blog/blog_author.jpg" alt="Автор блога" height="100px" width="100px" id="blog_author_img">
+                    <h1>О блоге</h1>
+                </div>
+                <p>Здравствуй! Меня зовут Александр. Этот блог — моё пространство для отдыха и творчества, посвящённое миру кино и сериалов.
+                    Здесь ты найдёшь обзоры новинок, личные рецензии на премьеры и, конечно же, горячие обсуждения трейлеров самых ожидаемых проектов.
+                    Я не претендую на звание кинокритика, я просто делюсь своим взглядом со зрителем.
+                    Если тебе интересно узнать, что я думаю о новых «Человеке-пауке», «Дюне» или сериале по «Гарри Поттеру» — оставайся, здесь будет о чём поговорить!</p>
+            </section>
+            <section class="last_posts">
+                <ul class="last_posts_list">
+                    <li>
+                        <article class="posts_container" >
+                            <hr class="posts_divider">
+                            <div class="post_card_information">
+                                <img src="/static/images/blog/Harry_Potter.webp" alt="" class="posts_img">
+                                <div class="post_card_text">
+                                    <h3>Вышел трейлер нового сериала по Гарри Поттеру</h3>
+                                    <p>Первый взгляд на Хогвартс в сериальном формате. Максимально близко к книгам: новые лица, детальные костюмы и знакомая музыка Уильямса. Разбираем кадры, сравниваем с фильмами. Премьера в 2026 году. Стоит ли ждать?</p>
+                                </div>
+                            </div>
+                        </article>
+                    </li>
+                    <li>
+                        <article class="posts_container" >
+                            <hr class="posts_divider">
+                            <div class="post_card_information">
+                                <img src="/static/images/blog/dune_2.jpg" alt="" class="posts_img">
+                                <div class="post_card_text">
+                                    <h3>«Дюна: Часть вторая» — пустыня ждёт</h3>
+                                    <p>Долгожданное продолжение эпической саги Пола Атрейдеса. Рассказываем, удалось ли Дени Вильнёву превзойти первую часть, стоит ли идти в IMAX и почему Тимоти Шаламе теперь главная звезда научной фантастики. Без спойлеров, только впечатления.</p>
+                                </div>
+                            </div>
+                        </article>
+                    </li>
+                    <li>
+                        <article class="posts_container" >
+                            <hr class="posts_divider">
+                            <div class="post_card_information">
+                                <img src="/static/images/blog/Rick&Morty.jpg" alt="" class="posts_img">
+                                <div class="post_card_text">
+                                    <h3>«Рик и Морти»: 7 сезон без Джастина Ройланда</h3>
+                                    <p>Создатели сменили актёра озвучки главного дуэта. Как это повлияло на сериал? Собрали первые отзывы критиков, разобрали новый юмор и рассказываем, стоит ли продолжать смотреть культовый мультсериал или пора закрывать порталы.</p>
+                                </div>
+                            </div>
+                        </article>
+                    </li>
+                </ul>
+            </section>
+        </div>
+        <aside class="posts_categories">
+            <ul class="posts_categories_list">
+                <li>Фильмы</li>
+                <li>Сериалы</li>
+                <li>Мультфильмы</li>
+                <li>Мультсериалы</li>
+                <li>Аниме</li>
+            </ul>
+        </aside>
+    </div>
+</main>
+<footer>
+    <p>&copy; 2026 Личный блог Александра. Все права защищены.</p>
+</footer>
+
+<!-- Новая фиксированная кнопка темы -->
+<button class="theme-fab" id="themeToggle">🌙 Тёмная</button>
+
+<script src="/static/js/blog.js"></script>
+</body>
+</html>

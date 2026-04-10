@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Список задач</title>
+    <link rel="stylesheet" href="/static/css/todo.css">
+</head>
+<body>
+<header>
+    <div class="header_container">
+        <div class="logo">
+            <img src="/static/images/blog/blog%20logo.svg" alt="Логотип" height="50px" width="50px">
+            <h1>Список задач</h1>
+        </div>
+    </div>
+</header>
+
+<main>
+    <div class="todo-card">
+        <h2>Мои задачи</h2>
+        <div class="todo-form">
+            <input type="text" id="taskInput" placeholder="Новая задача...">
+            <button id="addTaskBtn">➕ Добавить</button>
+        </div>
+
+        <fieldset>
+            <legend>Фильтры</legend>
+            <div class="todo-filters">
+                <button data-filter="all" class="filter-btn active">Все</button>
+                <button data-filter="active" class="filter-btn">Активные</button>
+                <button data-filter="completed" class="filter-btn">Завершённые</button>
+            </div>
+        </fieldset>
+
+        <ul class="todo-list" id="todoList"></ul>
+        <div class="task-count" id="taskCount">Активных задач: 0</div>
+    </div>
+</main>
+
+<footer>
+    <p>&copy;Список задач</p>
+</footer>
+
+<button class="theme-fab" id="themeToggle">🌙 Тёмная</button>
+
+<script src="/static/js/todo.js"></script>
+</body>
+</html>

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Регистрация</title>
+    <link rel="stylesheet" href="/static/css/register.css">
+</head>
+<body>
+<main>
+    <div class="register-card">
+        <h2>Создать аккаунт</h2>
+        <form id="registerForm">
+            <div class="form-group">
+                <label>Имя *</label>
+                <input type="text" name="name" required placeholder="Александр">
+            </div>
+            <div class="form-group">
+                <label>Email *</label>
+                <input type="email" name="email" required pattern="[^@\s]+@[^@\s]+\.[^@\s]+" placeholder="example@mail.ru">
+            </div>
+            <div class="form-group">
+                <label>Пароль *</label>
+                <input type="password" name="password" id="password" required>
+            </div>
+            <div class="form-group">
+                <label>Подтверждение пароля *</label>
+                <input type="password" id="confirmPassword" required>
+                <div class="error-message" id="passwordError"></div>
+            </div>
+            <div class="form-group">
+                <label>Дата рождения</label>
+                <input type="date" name="birthdate">
+            </div>
+            <div class="form-group">
+                <label>Пол</label>
+                <div class="radio-group">
+                    <label><input type="radio" name="gender" value="male"> Мужской</label>
+                    <label><input type="radio" name="gender" value="female"> Женский</label>
+                </div>
+            </div>
+            <div class="form-group checkbox-group">
+                <input type="checkbox" id="agree" required>
+                <label for="agree">Согласен с условиями *</label>
+            </div>
+            <button type="submit">Зарегистрироваться</button>
+            <div id="formErrors" class="form-errors"></div>
+        </form>
+    </div>
+    <button class="theme-btn" id="themeToggle">🌙 Тёмная</button>
+</main>
+<script src="/static/js/register.js"></script>
+</body>
+</html>

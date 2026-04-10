@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Галерея</title>
+    <link rel="stylesheet" href="/static/css/gallery.css">
+</head>
+<body>
+<header>
+    <div class="header_container">
+        <div class="logo">
+            <img src="/static/images/blog/blog%20logo.svg" alt="Логотип" height="50px" width="50px">
+            <h1>Галерея</h1>
+        </div>
+    </div>
+</header>
+
+<main>
+    <div class="gallery-container">
+        <div class="gallery" id="gallery"></div>
+    </div>
+</main>
+
+<footer>
+    <p>&copy; 2026 Галерея изображений</p>
+</footer>
+
+<button class="theme-fab" id="themeToggle">🌙 Тёмная</button>
+
+<!-- Модальное окно -->
+<div id="modal" class="modal">
+    <div class="modal-content">
+        <button class="close-modal">&times;</button>
+        <button class="nav-btn prev">‹</button>
+        <img class="modal-img" src="" alt="Полное изображение">
+        <button class="nav-btn next">›</button>
+    </div>
+</div>
+
+<script src="/static/js/gallery.js"></script>
+</body>
+</html>
